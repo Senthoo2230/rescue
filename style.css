@@ -1,0 +1,20 @@
+.welcome {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+.home{
+    background-color: blue;
+    font-size: larger;
+    text-decoration: underline;
+     font-style: italic;
+     color: white;
+}
+.btn{
+    margin-top: 10px;
+    background-color: green;
+    color: white;
+    border: red;
+    height: 40px;
+    width: 100px;
+}
